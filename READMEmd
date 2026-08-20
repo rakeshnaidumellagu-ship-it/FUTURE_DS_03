@@ -1,0 +1,28 @@
+# Marketing Funnel & Conversion Performance Analysis
+
+## Project Overview
+This project analyzes marketing funnel performance to identify conversion drop-offs and opportunities for improvement.
+
+## Key Metrics
+- Total Views: 1,016,239
+- Total Cart Actions: 15,040
+- Total Purchases: 17,296
+- View to Cart Conversion: 1.48%
+- View to Purchase Conversion: 1.70%
+- View to Cart Drop-off: 98.52%
+
+## Tools Used
+- Excel / WPS Office
+- Data Analysis
+- Data Visualization
+
+## Key Insights
+The analysis shows a significant gap between product views and cart actions.
+
+## Recommendations
+- Improve product pages.
+- Make the Add to Cart button more visible.
+- Use personalized product recommendations and offers.
+
+## Deliverable
+The completed Excel dashboard and analysis are included in this repository.
